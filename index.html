@@ -1,75 +1,132 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-<body>
-<title> Birthday ni edmar(secret)</title>
-<link rel="stylesheet" href="style.css">
-<div class="container">
-    <img src="edmarbirthday.jpg" alt="larawan ni edmar" class="side-image">
-<form>
-<fieldset>
-	<legend>Edmars's birthday pogi</legend>
-	<label for="name">Name:</label>
-	<input type="text" id="name"name"name" placeholder="Enter your name"required autofocus>
-<br>
-<br>
-	<label for="identity">Do you know edmar?</label>
-	<input type="text" id="identity"Identity"identity" placeholder="?"required>
-<br>
-<br>
-	<label for="email">Email:</label>
-	<input type="text" id="email"Email"email" placeholder="example@gmail.com"required>
-<br>
-<br>
-	<label for="relationship">Relationship:</label>
-	<select id "relationship" name="What is your relationship with edmar"required> <option value" ">Select one of the following</option>
-<option value="family">Family</option>
-<option value="Friends">Friends</option>
-<option value="wife">Wife</option>
-<option value="peer">Peer</option>
-<option value="crush">Crush</option>
-</select>
-</fieldset>
-<br>
-	<fieldset>
-	<legend>Edmars's Birthday (are u free?)</legend>
-	<label for="place">places:</label>
-	<select id="place" name="place" required>
-	<option value=" ">pick one</option>
-	<option value="pool">Pool</option>
-	<option value="Beach">Beach</option>
-	<option value="house">just in the house</option>
-	</select>
-<br>
-<br>
-	<label for="quantitytest">how many days are you free?</label>
-	<input 
-	type="number"
-	id="quantity"
-	name="quantity"
-	min="1"
-	max="5"
-	value="1" required>
-<br>
-<br>
-	<label for="date">When are u free?</label>
-	<input type="date"
-	id="date"
-	name="date"
-	required>
-<br>
-<br>
-	<label> <h1> Are you down?</h1> <input type="radio"
-	name="are you down?"
-	value="yes">YES</label>
-<br>
-	<label> <input type="radio"
-	name="are you down?"
-	value="no">No</label>
-</fieldset>
-<button type="submit">Submit</button>
-</form>
-</div>
-</body>
-</head>
-</html>
+    <head>
+        <meta charset="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Edmar's birthday party</title>
+        <link rel="stylesheet" href="style.css">
+    </head>  
+    <body>
+        <div class="container">
+            <header>
+                <img src="edmarbirthday.jpg" alt="edmarbirthday">
+                <div>
+                    <h1>Edmar's Birthday Party</h1>
+                    <p>Customer Satisfaction and Feedback Survey</p>
+                </div>
+            </header>
+            <form action="#" method="post">
+                <fieldset>
+                    <legend>1. About You</legend>
+                    <label for="name">Name (Optional):</label>
+                    <input type="text" id="name" name="name" placeholder="Enter your name" minlength="2" maxlength="50" autocomplete="name">
+                    <br><br>
+                    <label for="relationship">Your relationship with Edmar:</label>
+                    <select id="relationship" name="relationship" required>
+                        <option value="">Select One</option>
+                        <option value="friend">Friend</option>
+                        <option value="classmate">Classmate</option>
+                        <option value="family">Family</option>
+                        <option value="relative">Relative</option>
+                    </select>
+                    <br><br>
+                    <label for="people">
+                        How many people did you attend with?
+                    </label>
+                    <input type="number" id="people" name="people" min="0" max="20" step="1">
+                </fieldset>
+                <fieldset>
+                    <legend>2. Party Experience</legend>
+                    <p><b>How would you rate the party overall?</b></p>
+                    <label>
+                        <input type="radio" name="rating" value="excellent" required>Excellent
+                    </label> 
+                    <br>
+                    <label>
+                        <input type="radio" name="rating" value="good" required>Good
+                    </label>
+                    <br>
+                    <label>
+                        <input type="radio" name="rating" value="average" required>Average
+                    </label>
+                    <label>
+                        <input type="radio" name="rating" value="poor" required>Poor
+                    </label>
+                    <br><br>
+                    <label for="food">How satisfied were you with the food?</label>
+                    <select id="food" name="food" required>
+                        <option value="">Select rating</option>
+                        <option value="very-satisfied">Very Satisfied</option>
+                        <option value="satisfied">Satisfied</option>
+                        <option value="neutral">Neutral</option>
+                        <option value="unsatisfied">Unsatisfied</option>
+                    </select>
+                    <br><br>
+                    <label for="venue">How was the venue?</label>
+                    <select id="venue" name="venue" required>
+                        <option value="">Select rating</option>
+                        <option value="excellent">Excellent</option>
+                        <option value="good">Good</option>
+                        <option value="average">Average</option>
+                        <option value="poor">Poor</option>
+                    </select>
+                    <br><br>
+                    <p><b>How would you rate the activities?</b></p>
+                    <input type="range" id="activities" name="activities" min="1" max="5" step="1" value="3">
+                    <p>1 = Poor &nbsp;&nbsp; 5 = Excellent</p>
+                    <p><b>Did you enjoy the party?</b></p>
+                    <label>
+                        <input type="radio" name="enjoy" value="yes" required>Yes
+                    </label>
+                    <label>
+                        <input type="radio" name="enjoy" value="no" required>No
+                    </label>
+                </fieldset>
+                <fieldset>
+                    <legend>3. Your Feedback</legend>
+                    <p><b>What did you enjoy during the party?</b></p>
+                    <label>
+                        <input type="checkbox" name="favorite" value="food">Food
+                    </label>
+                    <br>
+                    <label>
+                        <input type="checkbox" name="favorite" value="games">Games
+                    </label>
+                    <br>
+                    <label>
+                        <input type="checkbox" name="favorite" value="music">Music
+                    </label>
+                    <label>
+                        <input type="checkbox" name="favorite" value="friends">Friends
+                    </label>
+                    <br><br>
+                    <label for="memory">What was your favorite part of the party?</label>
+                    <textarea id="memory" name="memory" rows="4" minlength="5" maxlength="300" placeholder="Write your answer here..." required></textarea>
+                    <br><br>
+                    <label for="improve">What can be improved for future celebration?</label>
+                    <textarea id="improve" name="improve" rows="4" minlength="5" maxlength="300" placeholder="Write your suggestions here..."></textarea>
+                    <br><br>
+                    <label for="recommend">Would you recommend a celebration like this?</label>
+                    <select id="recommend" name="recommend" required>
+                        <option value="">Select One</option>
+                        <option value="yes">Definitely</option>
+                        <option value="maybe">Maybe</option>
+                        <option value="no">Not Really</option>
+                    </select>
+                </fieldset>
+                <fieldset>
+                    <legend>4. Additional Comments</legend>
+                    <label for="comments">Do you have any additional comments?</label>
+                    <textarea id="comments" name="comments" rows="5" maxlength="300" placeholder="Write your comments here..."></textarea>
+                </fieldset>
+                <div class="button">
+                    <button type="submit">Submit Survey</button>
+                    <button type="reset">Clear Form</button>
+                </div>
+            </form>
+            <footer>
+                <p>Edmar's Birthday Party Survey</p>
+                <p>Thank you for your feedback!</p>
+            </footer>
+        </div>
+    </body>    
+</html> 
